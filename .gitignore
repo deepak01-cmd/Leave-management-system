@@ -1,0 +1,16 @@
+# Environment / secrets
+.env
+secrets.json
+config.local.js
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# clasp (if used locally)
+.clasp.json
+node_modules/
